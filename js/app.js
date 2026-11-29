@@ -345,7 +345,7 @@
     var lines = [
       '[2026년 연금저축·IRP 세액공제 계산]',
       (r.kind === 'self' ? '종합소득금액 ' : '총급여 ') + fmtMan(r.income) + ' · 공제율 ' + r.rateInfo.label,
-      '예상 결정세액 ' + fmtMan(r.tax) + (r.taxMode === 'auto' ? ' (자동 추정)' : ''),
+      '예상 결정세액 ' + fmtWon(r.tax) + (r.taxMode === 'auto' ? ' (자동 추정)' : ''),
       '기납입: 연금저축 ' + fmtMan(r.pension) + ' / IRP ' + fmtMan(r.irp) + ' / ISA 전환 ' + fmtMan(r.isa),
       '→ 최적 추가 납입 ' + fmtMan(r.optimal) + ' (연금저축 ' + fmtMan(r.allocPension) + ', IRP ' + fmtMan(r.allocIrp) + ')',
       '→ 추가 환급 ' + fmtMan(r.extraRefund) + ' / 납입 후 세액공제 ' + fmtMan(r.creditAfter),
