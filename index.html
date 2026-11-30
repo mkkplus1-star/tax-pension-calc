@@ -67,6 +67,17 @@
 <link rel="preload" href="assets/fonts/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/Pretendard-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css?v=20261129a">
+<!-- GA4: 비공개 방문·유입 집계 (화면에 표시되는 요소 없음) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NTSP6HP2P4"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-NTSP6HP2P4');
+document.addEventListener('click',function(e){
+var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;
+var h=a.href||'';if(!/link\.coupang\.com|coupang\.com|brandconnect/i.test(h))return;
+gtag('event','affiliate_click',{link_url:h,page_path:location.pathname,link_text:(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,80)});
+},true);
+</script>
 </head>
 <body>
 
