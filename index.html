@@ -363,14 +363,24 @@ gtag('event','affiliate_click',{link_url:h,page_path:location.pathname,link_text
 </section>
 
 <style>
-.prg-cta .wrap{padding-top:4px;padding-bottom:28px}
+.prg-cta .wrap{padding-top:4px;padding-bottom:28px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .prg-cta a{display:flex;align-items:center;gap:14px;padding:15px 18px;background:#fffaef;border:1px solid #f1dcae;border-left:4px solid #f0a92b;border-radius:14px;text-decoration:none;color:var(--ink,#0e1a2b);transition:transform .15s ease,box-shadow .15s ease}
 .prg-cta a:hover,.prg-cta a:focus-visible{transform:translateY(-1px);box-shadow:0 10px 24px -14px rgba(16,32,56,.4);outline:none}
 .prg-cta .ico{font-size:23px;line-height:1;flex:0 0 auto}
 .prg-cta .txt{flex:1;min-width:0}
 .prg-cta .txt b{display:block;font-size:15px;letter-spacing:-.01em}
-.prg-cta .txt span{display:block;margin-top:3px;font-size:13px;line-height:1.5;color:#6b6149}
+.prg-cta .txt span{display:block;margin-top:3px;font-size:13px;line-height:1.5;color:#6b6149;word-break:keep-all}
 .prg-cta .go{flex:0 0 auto;padding:9px 14px;border-radius:999px;background:#f0a92b;color:#2a1c00;font-size:13px;font-weight:700;white-space:nowrap}
+.prg-cta a.hazmat{background:#f2faf5;border-color:#c9ecd7;border-left-color:#16a34a}
+.prg-cta a.hazmat .txt span{color:#4f6a5b}
+.prg-cta a.hazmat .go{background:#16a34a;color:#fff}
+.prg-cta a.chem{background:#f1f8fd;border-color:#c9e3f7;border-left-color:#0891b2}
+.prg-cta a.chem .txt span{color:#4a6478}
+.prg-cta a.chem .go{background:#0891b2;color:#fff}
+.prg-cta a.ai{background:#f5f3ff;border-color:#d9d3f7;border-left-color:#6d5ce7}
+.prg-cta a.ai .txt span{color:#544b7a}
+.prg-cta a.ai .go{background:#6d5ce7;color:#fff}
+@media(max-width:760px){.prg-cta .wrap{grid-template-columns:1fr}}
 @media(max-width:560px){.prg-cta a{flex-wrap:wrap;align-items:flex-start;gap:8px 12px}.prg-cta .txt{flex:1 1 200px}.prg-cta .go{width:100%;text-align:center}}
 </style>
 <section class="prg-cta" aria-label="웹게임 안내">
@@ -379,7 +389,31 @@ gtag('event','affiliate_click',{link_url:h,page_path:location.pathname,link_text
       <span class="ico" aria-hidden="true">🎮</span>
       <span class="txt">
         <b>잠깐 쉬어가기 · 프로신고러 키우기</b>
-        <span>불법 주정차·꽁초 투기 빌런을 잡고 백수에서 대통령까지. 법령 퀴즈 생활 시뮬레이션 게임.</span>
+        <span>불법 주정차·꽁초 투기·원산지 둔갑 빌런을 잡으며 백수에서 국회의원·국민권익위원장·대통령까지. 법령 퀴즈 생활 시뮬레이션.</span>
+      </span>
+      <span class="go">게임 하러 가기 →</span>
+    </a>
+    <a class="hazmat" href="https://mkkplus1-star.github.io/hazmat-expert-game/" target="_blank" rel="noopener">
+      <span class="ico" aria-hidden="true">🦺</span>
+      <span class="txt">
+        <b>잠깐 쉬어가기 · 위험물 전문가 키우기</b>
+        <span>위험물 제1~6류 기출·법령 퀴즈로 무자격 수습에서 화공안전기술사·소방산업기술원 원장·행정안전부 장관까지. 물질도감 40종.</span>
+      </span>
+      <span class="go">게임 하러 가기 →</span>
+    </a>
+    <a class="chem" href="https://mkkplus1-star.github.io/chem-career-game/" target="_blank" rel="noopener">
+      <span class="ico" aria-hidden="true">🧪</span>
+      <span class="txt">
+        <b>잠깐 쉬어가기 · 화학 전공 커리어 키우기</b>
+        <span>화학 전공 신입생에서 취업·대학원 관문을 뚫어 그룹 CEO·석좌교수·노벨화학상까지. 화학 퀴즈 커리어 시뮬레이션.</span>
+      </span>
+      <span class="go">게임 하러 가기 →</span>
+    </a>
+    <a class="ai" href="https://mkkplus1-star.github.io/human-or-ai-game/" target="_blank" rel="noopener">
+      <span class="ico" aria-hidden="true">🤖</span>
+      <span class="txt">
+        <b>신작 · 인간인가 AI인가</b>
+        <span>2040년 AI 보안통제국 감별관이 되어 진술·생체 신호·딥 스캔으로 인간과 불법 AI를 판정. 심사 60건·엔딩 10종.</span>
       </span>
       <span class="go">게임 하러 가기 →</span>
     </a>
@@ -401,7 +435,7 @@ gtag('event','affiliate_click',{link_url:h,page_path:location.pathname,link_text
       <a href="https://www.youtube.com/@chemtechnote" target="_blank" rel="noopener">유튜브 @chemtechnote</a>
       <a href="https://mkkplus1-star.github.io/chem-cert-cbt/" target="_blank" rel="noopener">화공·안전 자격증 무료 CBT</a>
       <a href="https://mkkplus1-star.github.io/chem-editor/" target="_blank" rel="noopener">화학구조 편집기</a>
-      <a href="https://mkkplus1-star.github.io/pro-reporter-game/" target="_blank" rel="noopener">🎮 프로신고러 키우기</a>
+      <a href="https://mkkplus1-star.github.io/#games" target="_blank" rel="noopener">🎮 웹게임 4중</a>
       <a href="https://mkkplus1-star.github.io/privacy.html">개인정보처리방침</a>
       <a href="https://mkkplus1-star.github.io/about.html">사이트 소개·문의</a>
     </div>
