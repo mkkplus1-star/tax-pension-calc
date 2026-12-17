@@ -12,10 +12,10 @@
   var AFF = {
     enabled: true,
     title: '마법의 연금 굴리기 (전면 개정판)',
-    desc: '연금저축·IRP·ISA 절세 삼총사를 ETF로 자산배분 · 16,200원',
+    desc: '연금저축·IRP·ISA 절세 삼총사를 ETF로 자산배분',
     url: 'https://link.coupang.com/a/i4JydbgkGy',
     cta: '쿠팡에서 보기',
-    disclosure: '이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
+    disclosure: '이 페이지의 링크로 구매해도 구매 가격에는 변동이 없으며, 판매자로부터 일정 수수료를 제공받습니다.'
   };
 
   var state = {
